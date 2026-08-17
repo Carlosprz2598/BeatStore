@@ -14,3 +14,5 @@ build/
 **/.env.local
 
 *.log
+# Archivos comprimidos locales
+*.zip
